@@ -149,6 +149,9 @@
   "queueSkippedByFilter": {
     "message": "$1 با فیلتر پاداش شما سازگار نیست"
   },
+  "queueSkippedGuide": {
+    "message": "چرا یک کمپین رد می‌شود؟"
+  },
   "queueActionRequired": {
     "message": "نیازمند اقدام"
   },
@@ -238,6 +241,9 @@
   },
   "openInventory": {
     "message": "بازکردن موجودی"
+  },
+  "openGuide": {
+    "message": "راهنمای کاربر"
   },
   "openActivity": {
     "message": "بازکردن فعالیت‌ها"

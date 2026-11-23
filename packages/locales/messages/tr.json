@@ -149,6 +149,9 @@
   "queueSkippedByFilter": {
     "message": "$1 ödül filtrenin dışında"
   },
+  "queueSkippedGuide": {
+    "message": "Bir kampanya neden atlanıyor?"
+  },
   "queueActionRequired": {
     "message": "İşlem gerekli"
   },
@@ -238,6 +241,9 @@
   },
   "openInventory": {
     "message": "Envanteri aç"
+  },
+  "openGuide": {
+    "message": "Kullanıcı kılavuzu"
   },
   "openActivity": {
     "message": "Geçmişi aç"

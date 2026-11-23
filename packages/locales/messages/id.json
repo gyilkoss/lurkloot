@@ -149,6 +149,9 @@
   "queueSkippedByFilter": {
     "message": "$1 di luar filter hadiah Anda"
   },
+  "queueSkippedGuide": {
+    "message": "Mengapa kampanye dilewati?"
+  },
   "queueActionRequired": {
     "message": "Perlu tindakan"
   },
@@ -238,6 +241,9 @@
   },
   "openInventory": {
     "message": "Buka inventaris"
+  },
+  "openGuide": {
+    "message": "Panduan pengguna"
   },
   "openActivity": {
     "message": "Buka aktivitas"
