@@ -43,7 +43,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
       - name: Mark the candidate head as pending
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -66,7 +66,7 @@ jobs:
       - uses: pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86 # v6
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       # The store screenshot dashboard tests drive a real Chromium against local
@@ -181,7 +181,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
       - uses: actions/download-artifact@v8
         with:
           name: candidate-extension-${{ inputs.version }}
@@ -274,7 +274,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
       - name: Update the candidate status comment
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -300,7 +300,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
       - name: Record the required candidate result on its head SHA
         env:
           GITHUB_TOKEN: ${{ github.token }}
